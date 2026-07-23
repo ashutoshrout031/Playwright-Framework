@@ -28,7 +28,7 @@ from pages.search_results_page import SearchResultsPage
 from config import Config
 
 
-@pytest.mark.regression
+# @pytest.mark.regression
 def test_add_product_to_cart(page):
     """
     Automated Test Case: Verify user can search and add a product to the cart.
